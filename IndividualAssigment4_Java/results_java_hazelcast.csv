@@ -1,0 +1,8 @@
+N,blockSize,naiveMs,blockedMs,distributedMs,equalNaiveBlocked,equalNaiveDistributed
+32,32,0,1,13,true,true
+64,32,1,4,8,true,true
+128,32,3,13,48,true,true
+256,32,28,13,40,true,true
+512,32,208,84,144,true,true
+1024,32,2122,696,363,true,true
+2048,32,55509,5454,1910,true,true

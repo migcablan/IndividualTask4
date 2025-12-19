@@ -1,0 +1,8 @@
+N,blockSize,processes,naiveMs,blockedMs,distributedMs,equalNaiveBlocked,equalNaiveDistributed
+32,32,16,1.517,2.001,204.147,True,True
+64,32,16,20.343,15.987,202.280,True,True
+128,32,16,113.212,125.771,303.064,True,True
+256,32,16,849.801,979.764,618.376,True,True
+512,32,16,8563.416,10088.951,2891.799,True,True
+1024,32,16,98459.251,80231.468,19942.300,True,True
+2048,32,16,846630.612,648088.284,154518.990,True,True
